@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Aswanth Sagabala — Portfolio</title>
+  <meta name="description" content="Portfolio of Aswanth Sagabala — Front-end UI Developer" />
+  <style>
+    :root{
+      --bg:#0f1724;
+      --card:#0b1220;
+      --muted:#9aa8bf;
+      --accent:#7c3aed;
+      --glass: rgba(255,255,255,0.04);
+      --radius:16px;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:linear-gradient(180deg,#071028 0%, var(--bg) 100%);color:#e6eef8;min-height:100vh;line-height:1.5}
+    .container{max-width:1100px;margin:40px auto;padding:24px}
+
+    header{display:flex;gap:24px;align-items:center}
+    .avatar{width:120px;height:120px;border-radius:20px;background:linear-gradient(135deg,var(--accent),#3b82f6);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:28px;color:white;box-shadow:0 6px 30px rgba(0,0,0,0.6)}
+    h1{margin:0;font-size:28px}
+    .sub{color:var(--muted);margin-top:6px}
+
+    .grid{display:grid;grid-template-columns:1fr 360px;gap:24px;margin-top:22px}
+
+    /* main card */
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:20px;border-radius:var(--radius);box-shadow:0 8px 40px rgba(2,6,23,0.6);border:1px solid rgba(255,255,255,0.03)}
+
+    .section-title{display:flex;align-items:center;gap:8px;margin-bottom:12px}
+    .pill{background:var(--glass);padding:6px 10px;border-radius:999px;color:var(--muted);font-size:13px}
+
+    .skills{display:flex;flex-wrap:wrap;gap:10px}
+    .skill{background:rgba(255,255,255,0.03);padding:8px 12px;border-radius:999px;font-weight:600;color:#dbeafe}
+
+    .about p{color:var(--muted);margin:0}
+
+    .timeline{display:flex;flex-direction:column;gap:14px}
+    .item{background:rgba(255,255,255,0.02);padding:12px;border-radius:12px;border:1px solid rgba(255,255,255,0.02)}
+    .item h4{margin:0 0 6px 0}
+    .meta{color:var(--muted);font-size:13px}
+
+    /* sidebar */
+    aside{position:relative}
+    .contact-list{display:flex;flex-direction:column;gap:8px}
+    .contact-item{display:flex;gap:10px;align-items:center;padding:10px;border-radius:10px;background:rgba(255,255,255,0.02)}
+    .small{font-size:13px;color:var(--muted)}
+
+    footer{margin-top:30px;color:var(--muted);font-size:13px;text-align:center}
+
+    /* responsive */
+    @media (max-width:900px){
+      .grid{grid-template-columns:1fr;}
+      header{flex-direction:row}
+      .avatar{width:96px;height:96px}
+    }
+
+    /* micro animations */
+    .btn{display:inline-block;padding:10px 14px;border-radius:10px;background:linear-gradient(90deg,var(--accent),#06b6d4);color:white;text-decoration:none;font-weight:700;box-shadow:0 8px 30px rgba(124,58,237,0.18)}
+    .btn:active{transform:translateY(1px)}
+
+    .project-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+    .project{padding:12px;border-radius:12px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border:1px solid rgba(255,255,255,0.02)}
+    @media (max-width:600px){.project-grid{grid-template-columns:1fr}}
+
+    .tag{display:inline-block;padding:6px 10px;border-radius:999px;background:rgba(255,255,255,0.02);font-size:13px;color:var(--muted)}
+
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="avatar">AS</div>
+      <div>
+        <h1>Aswanth Sagabala</h1>
+        <div class="sub">Front‑end UI Developer • Bengaluru, India</div>
+        <div class="sub">aswanthsagabala1721@gmail.com • +91 7659007757</div>
+      </div>
+      <div style="margin-left:auto;display:flex;gap:10px;align-items:center">
+        <a class="btn" href="#contact">Contact</a>
+        <a class="btn" href="#resume" style="background:transparent;border:1px solid rgba(255,255,255,0.06);">Download CV</a>
+      </div>
+    </header>
+
+    <main class="grid">
+      <section>
+        <div class="card about">
+          <div class="section-title"><span class="pill">Summary</span></div>
+          <p>Dynamic front-end UI developer with hands-on experience on academic projects and a one‑month internship at Labmentix Pvt. Ltd. Specialised in responsive design with HTML, CSS, and JavaScript. Strong collaboration skills and familiarity with SQL and Python — focused on building fast, accessible, and polished user interfaces.</p>
+        </div>
+
+        <div style="height:16px"></div>
+
+        <div class="card">
+          <div class="section-title"><span class="pill">Skills</span></div>
+          <div class="skills">
+            <div class="skill">HTML</div>
+            <div class="skill">CSS</div>
+            <div class="skill">Responsive Design</div>
+            <div class="skill">JavaScript (Basics)</div>
+            <div class="skill">React (exposure)</div>
+            <div class="skill">Python</div>
+            <div class="skill">SQL</div>
+            <div class="skill">Cross‑browser Testing</div>
+          </div>
+        </div>
+
+        <div style="height:16px"></div>
+
+        <div class="card">
+          <div class="section-title"><span class="pill">Experience</span></div>
+          <div class="timeline">
+            <div class="item">
+              <h4>Web Development Intern — Labmentix Pvt. Ltd. (1 month)</h4>
+              <div class="meta">Internship — Academic project & technical exposure</div>
+              <p class="small" style="margin-top:8px;color:var(--muted)">Designed and implemented responsive user interfaces using HTML, CSS, and JavaScript. Improved performance and cross-browser compatibility. Collaborated on API integration to deliver a functional product aligned with project requirements.</p>
+            </div>
+          </div>
+        </div>
+
+        <div style="height:16px"></div>
+
+        <div class="card">
+          <div class="section-title"><span class="pill">Projects (Ideas you can showcase)</span></div>
+          <div class="project-grid">
+            <div class="project">
+              <strong>Responsive Portfolio</strong>
+              <div class="small">A personal website built with HTML/CSS and small JS for interactions.</div>
+              <div style="margin-top:8px"><span class="tag">Design</span> <span class="tag">Accessibility</span></div>
+            </div>
+            <div class="project">
+              <strong>PG Listing Prototype</strong>
+              <div class="small">A searchable list of PG accommodations with filter UI and ratings — demo using static JSON.</div>
+              <div style="margin-top:8px"><span class="tag">Frontend</span> <span class="tag">UX</span></div>
+            </div>
+            <div class="project">
+              <strong>Train Tracker UI (Concept)</strong>
+              <div class="small">Map-based UI concept for showing train routes and status — idea from your railway app plan.</div>
+              <div style="margin-top:8px"><span class="tag">Mapping</span> <span class="tag">Realtime UI</span></div>
+            </div>
+            <div class="project">
+              <strong>Assessment Dashboard</strong>
+              <div class="small">Dashboard for online assessments with MCQs and result view.</div>
+              <div style="margin-top:8px"><span class="tag">Dashboard</span> <span class="tag">Interactivity</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div style="height:16px"></div>
+
+        <div class="card">
+          <div class="section-title"><span class="pill">Education</span></div>
+          <div class="timeline">
+            <div class="item">
+              <h4>B.Com (Computer Applications) — Sri Krishna Devaraya University</h4>
+              <div class="meta">Graduation: 2025 • JC Nagireddy Memorial Degree College • 65.0%</div>
+            </div>
+            <div class="item">
+              <h4>Intermediate — Sri Masters Junior College</h4>
+              <div class="meta">2021 • 65.9%</div>
+            </div>
+            <div class="item">
+              <h4>SSC — Sri Saradha Vidhya Mandir</h4>
+              <div class="meta">2019 • Grade: 8.5</div>
+            </div>
+          </div>
+        </div>
+
+      </section>
+
+      <aside>
+        <div class="card" id="contact">
+          <div class="section-title"><span class="pill">Contact</span></div>
+          <div class="contact-list">
+            <div class="contact-item"><strong>Email:</strong><div style="margin-left:auto;color:var(--muted)">aswanthsagabala1721@gmail.com</div></div>
+            <div class="contact-item"><strong>Phone:</strong><div style="margin-left:auto;color:var(--muted)">+91 7659007757</div></div>
+            <div class="contact-item"><strong>Location:</strong><div style="margin-left:auto;color:var(--muted)">Bengaluru, India 560037</div></div>
+          </div>
+
+          <div style="height:18px"></div>
+
+          <div class="section-title"><span class="pill">Languages</span></div>
+          <div class="small">Telugu — Native<br/>English — Proficient (C2)</div>
+
+          <div style="height:18px"></div>
+
+          <div class="section-title"><span class="pill">Additional</span></div>
+          <ul class="small" style="margin:0;padding-left:16px;color:var(--muted)">
+            <li>Analytical & problem-solving</li>
+            <li>Communication & collaboration</li>
+            <li>Fast learner, continuous development</li>
+          </ul>
+
+        </div>
+
+        <div style="height:16px"></div>
+
+        <div class="card" id="resume">
+          <div class="section-title"><span class="pill">Quick Actions</span></div>
+          <a class="btn" href="mailto:aswanthsagabala1721@gmail.com">Email Me</a>
+          <div style="height:10px"></div>
+          <a class="btn" href="#" style="background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted)">Download Resume (PDF)</a>
+        </div>
+
+      </aside>
+    </main>
+
+    <footer>
+      Built with ❤️ using HTML & CSS — tweak colors, fonts and add your projects to make it yours.
+    </footer>
+  </div>
+</body>
+</html>
